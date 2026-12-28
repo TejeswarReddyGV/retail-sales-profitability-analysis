@@ -48,10 +48,7 @@ Power BI Desktop (DAX & Interactive Visuals)
 ---
 
 ## Dashboard Preview
-
-> *Add your exported Power BI dashboard screenshots into the `Screenshots/` folder to render them below.*
-
-![Superstore Executive Overview Dashboard](Screenshots/powerbi_dashboard_1.png) ![Filtered Dashboard View — 2016, East, Technology](Screenshots/powerbi_dashboard_2.png)
+<img width="1101" height="618" alt="Screenshot 2026-12-28 112437" src="https://github.com/user-attachments/assets/72bea4e6-1951-4f39-b088-c169372d2657" />
 
 ---
 
